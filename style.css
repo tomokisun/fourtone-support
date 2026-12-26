@@ -1,0 +1,25 @@
+:root { color-scheme:light; font:16px/1.85 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; color:#20302a; background:#dedcd4 }
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:linear-gradient(#ebe9e3, #dedcd4 32rem) }
+main,footer { max-width:45rem; margin:auto; padding:clamp(20px,5vw,44px) }
+header { display:flex; align-items:center; gap:16px; margin:6px 0 34px }
+header a { display:flex; align-items:center; gap:16px; color:inherit; text-decoration:none }
+header img { width:64px; height:64px; border-radius:23%; box-shadow:0 6px 18px #4b4a4340 }
+header strong { font-size:1.6rem; font-weight:800; letter-spacing:-.01em }
+h1,h2 { line-height:1.5; text-wrap:balance }
+h1 { font-size:clamp(1.5rem,5vw,2.1rem); margin:10px 0 14px }
+h2 { margin:2.3rem 0 .6rem; font-size:1.2rem }
+p { margin:.45rem 0 1rem }
+a { color:#a32a14; text-underline-offset:4px; overflow-wrap:anywhere }
+a:focus-visible { outline:3px solid #506b48; outline-offset:4px }
+.contact { margin-top:2rem; padding:1.2rem 1.35rem; border-radius:16px 16px 46px 16px; color:#dfeabb; background:#233a31 }
+.contact h2 { margin-top:0 }
+.contact p:last-child { margin-bottom:0 }
+.contact a { color:#fff; font-weight:600 }
+.contact a:focus-visible { outline-color:#c8d79b }
+dl { margin:1rem 0; border-top:1px solid #20302a33 }
+dl div { display:grid; grid-template-columns:6rem 1fr; gap:0 1rem; padding:.6rem 0; border-bottom:1px solid #20302a33 }
+dt { font-weight:700 }
+dd { margin:0 }
+footer { display:flex; justify-content:space-between; align-items:baseline; gap:16px; flex-wrap:wrap; padding-top:1.5rem; border-top:1px solid #20302a33; font-size:.9rem }
+small { color:#4c5a53 }
